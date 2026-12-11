@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudDeploy Technologies | Digital & DevOps Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #08111f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background: #101e32;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #102542, #08111f);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 28px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #94a3b8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #14243a;
+    padding: 30px 22px;
+    border: 1px solid #263b55;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.about {
+    background: #101e32;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: #cbd5e1;
+}
+
+.contact p {
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #050b14;
+    color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CloudDeploy</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to <span>CloudDeploy Technologies</span></h1>
+    <p>Building Digital Solutions with Modern Technology.</p>
+    <p>Web Development | Docker | DevOps | Monitoring</p>
+    <a href="#services" class="btn">Explore Our Services</a>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <p class="subtitle">Technology solutions for modern businesses.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern and responsive website development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Docker Deployment</h3>
+            <p>Containerized application deployment and management.</p>
+        </div>
+
+        <div class="card">
+            <h3>DevOps Automation</h3>
+            <p>CI/CD pipelines and deployment automation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Monitoring</h3>
+            <p>Application and infrastructure monitoring solutions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About CloudDeploy</h2>
+    <p>CloudDeploy Technologies is building practical digital and DevOps solutions using modern technologies.</p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Interested in our technology solutions?</p>
+    <p>Contact details will be added soon.</p>
+</section>
+
+<footer>
+    <p>© 2026 CloudDeploy Technologies. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
