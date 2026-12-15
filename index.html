@@ -22,7 +22,7 @@ body {
 
 header {
     background: #101e32;
-    padding: 20px 8%;
+    padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -35,10 +35,8 @@ header {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #ffffff;
     font-size: 25px;
     font-weight: bold;
-    letter-spacing: 0.5px;
 }
 
 .logo span {
@@ -57,7 +55,7 @@ header {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 18px;
+    margin-left: 16px;
 }
 
 nav a:hover {
@@ -92,16 +90,18 @@ nav a:hover {
 .btn {
     display: inline-block;
     margin-top: 22px;
-    padding: 13px 28px;
+    padding: 12px 25px;
     background: #0284c7;
     color: white;
     text-decoration: none;
     border-radius: 7px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .btn:hover {
     background: #0369a1;
+    transform: translateY(-2px);
 }
 
 section {
@@ -147,6 +147,21 @@ section h2 {
     color: #cbd5e1;
 }
 
+.project-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.project-btn:hover {
+    background: #0369a1;
+}
+
 .about {
     background: #101e32;
 }
@@ -179,8 +194,15 @@ footer {
         gap: 15px;
     }
 
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
     nav a {
-        margin: 0 6px;
+        margin: 0;
         font-size: 13px;
     }
 
@@ -250,27 +272,31 @@ footer {
 
 <section id="portfolio">
     <h2>Our Portfolio</h2>
-    <p class="subtitle">Our practical DevOps project and technical work.</p>
+    <p class="subtitle">Explore our practical DevOps projects.</p>
 
     <div class="cards">
         <div class="card">
             <h3>CloudDeploy Pro</h3>
             <p>Docker-based web application deployment using Docker Compose.</p>
+            <a class="project-btn" href="https://github.com/lokesh7296/clouddeploy-docker-project" target="_blank" rel="noopener noreferrer">View Project</a>
         </div>
 
         <div class="card">
             <h3>Monitoring System</h3>
             <p>Application monitoring using Prometheus, Grafana and cAdvisor.</p>
+            <a class="project-btn" href="https://github.com/lokesh7296/clouddeploy-docker-project" target="_blank" rel="noopener noreferrer">View Project</a>
         </div>
 
         <div class="card">
             <h3>CI/CD Automation</h3>
             <p>Automated Docker image build and testing using GitHub Actions.</p>
+            <a class="project-btn" href="https://github.com/lokesh7296/clouddeploy-docker-project" target="_blank" rel="noopener noreferrer">View Project</a>
         </div>
 
         <div class="card">
             <h3>Nginx Reverse Proxy</h3>
             <p>Routing requests to multiple application containers using Nginx.</p>
+            <a class="project-btn" href="https://github.com/lokesh7296/clouddeploy-docker-project" target="_blank" rel="noopener noreferrer">View Project</a>
         </div>
     </div>
 </section>
